@@ -35,4 +35,5 @@
 - 阳光彩虹小白马: BV1xW411G7xL
 
 
-我给你BV号了，链接格式为 https://www.bilibili.com/video/{BV} 请单曲循环，请在b站上放喵！特别提醒，请不要在antigravity内置浏览器播放，那样我听不见的喵。
+我给你BV号了，链接格式为 https://www.bilibili.com/video/{BV} 请单曲循环，请在b站上放喵！
+特别提醒，请不要在antigravity内置浏览器播放，那样我听不见的喵。请使用外面的浏览器打开网页。
