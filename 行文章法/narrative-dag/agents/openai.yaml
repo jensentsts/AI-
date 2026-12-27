@@ -1,0 +1,4 @@
+interface:
+  display_name: "行文章法 · 知识谱系与叙事"
+  short_description: "先建知识依赖图，再排章节与段落，追踪对象变化和注意力，最后成篇并复核。"
+  default_prompt: "请用 $narrative-dag 为这份材料梳理受众已知、知识依赖和对象变化，按章节与段落排好叙述顺序，再写成完整稿件。"
